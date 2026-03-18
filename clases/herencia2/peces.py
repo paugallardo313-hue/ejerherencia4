@@ -8,7 +8,7 @@ class Pez(Animal):
         self.aletas = aletas
         
     def __str__(self):
-            return self.especie +" "+self.aletas
+        return super().__str__() +" "+self.aletas
     #Método funcional
     def nadar(self):
         print("pez nadando")
